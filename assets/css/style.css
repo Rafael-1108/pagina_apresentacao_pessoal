@@ -1,13 +1,23 @@
 :root {
     --bg-color: #fff;
     --text-color: #000;
-    --header-bg: #aaa;
+    --header-bg: #c7c7c7;
 }
 
 body.dark {
     --bg-color: #121212;
     --text-color: #f0f0f0;
     --header-bg: #333;
+}
+
+body.dark .habilidades {
+  background-color: #444; /* nova cor no modo escuro */
+  color: #fff;            /* se quiser mudar o texto também */
+}
+
+body.dark .sobre {
+  background-color: #444; 
+  color: #fff;            
 }
 
 * {
@@ -71,4 +81,24 @@ a {
 footer {
     text-align: center;
     padding: 20px;
+}
+
+.sobre, 
+.habilidades {
+    background-color: #c7c7c7;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 30px;
+    width: 70%;
+    height: auto;
+}
+
+.centralizar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
